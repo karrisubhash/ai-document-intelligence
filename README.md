@@ -1,7 +1,7 @@
 # AI Document Intelligence Platform
 
 [![CI](https://github.com/karrisubhash/ai-document-intelligence/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/karrisubhash/ai-document-intelligence/actions/workflows/ci.yml)
-**[Live site](https://adi-docs.koreacentral.cloudapp.azure.com)** ·
+**[Live site](https://adi-docs2.koreacentral.cloudapp.azure.com)** ·
 [Architecture](#architecture) · [Key decisions](#key-engineering-decisions) ·
 [Quick start](#quick-start) · [Full documentation](#reference-documentation)
 
@@ -66,7 +66,7 @@ documents verbatim. Click an image for full size.
 
 ## Live demo
 
-**<https://adi-docs.koreacentral.cloudapp.azure.com>** is the public site: the production Compose
+**<https://adi-docs2.koreacentral.cloudapp.azure.com>** is the public site: the production Compose
 stack on one 2 vCPU / 8 GB host since 2026-10-23, with the
 [small-server profile](docs/deployment/production.md#small-server-profile), a Let's Encrypt
 certificate renewed by certbot, and Gemini's free tier answering questions.
